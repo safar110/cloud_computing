@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Your Name</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Your Name</a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container content">
+      <h1>Contact</h1>
+      <p>Want to work together? Send a message:</p>
+      <form id="contactForm" class="contact-form">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="6" required></textarea></label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <p id="formStatus" class="muted"></p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container"><small>&copy; 2026 Your Name</small></div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

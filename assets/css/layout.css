@@ -1,0 +1,5 @@
+/* Layout helpers */
+.container{max-width:var(--max-width);margin:0 auto;padding:var(--container-padding)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+@media(min-width:720px){.nav a{margin-left:1.25rem}}

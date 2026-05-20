@@ -1,0 +1,5 @@
+@media print{
+  body{color:#000;background:#fff}
+  .site-header,.site-footer,.nav,.btn{display:none}
+  .container{padding:0}
+}
